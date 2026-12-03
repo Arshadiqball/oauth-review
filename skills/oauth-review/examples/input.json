@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "https://app.example/callback",
+    "https://app.example/renew"
+  ],
+  "used": [
+    "https://app.example/callback"
+  ]
+}
